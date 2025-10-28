@@ -1,0 +1,2 @@
+id,description,owner,impact,likelihood,mitigation
+R-1,Vendor API instability,TPM,High,Medium,Rate-limit & retries

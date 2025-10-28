@@ -1,0 +1,4 @@
+id,name,owner,status,conf,eta
+P-1001,CI/CD Modernization,Platform,On Track,0.85,2025-12-01
+P-1002,Doc AI Pilot,AI,At Risk,0.6,2025-03-15
+P-1003,Observability Upgrade,SRE,Watch,0.7,2025-06-30
